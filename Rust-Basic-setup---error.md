@@ -1,5 +1,6 @@
 ### Issues for visual code debugging
-https://users.rust-lang.org/t/setting-up-a-generic-launch-json-for-rust-in-vscode-solved/20520
+https://users.rust-lang.org/t/setting-up-a-generic-launch-json-for-rust-in-vscode-solved/20520.     
+https://users.rust-lang.org/t/blog-post-using-rust-with-visual-studio-code/12274.    
 Need to setup the launch.json file to below:
 ```
 {
